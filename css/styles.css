@@ -1,0 +1,139 @@
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 35px;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 100;
+
+}
+.estudis{
+    text-align: end;
+}
+.title{
+    text-align: center;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 100;
+    font-size: 100px;
+    margin: 120px 0 0;
+}
+.skills-menu{
+    text-align: center;
+}
+
+.about-me{
+    margin: 0 auto;
+    margin-top: 180px;
+    background-color: #488564;
+    opacity: 80%;
+    width: 723px;
+    border-top-left-radius:120px;
+    border-top-right-radius:120px;
+    height: 520px;
+    
+}
+.about-me .title{
+    padding-top: 130px;
+    font-size: 50px;
+}
+.about-me .description{
+    width: 420px;
+    padding-left: 267px;
+
+}
+
+.profile{
+    width: 260px;
+    margin-left: 250px;
+    margin-top: -360px;
+    z-index: 2;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.skills-set{
+    width: 100%;              /* or a fixed width */  
+    height: 1000px;  
+    background-image: url('../img/Portfoli\ copy.png');       /* must have a height, or nothing shows */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.skills-set .title{
+    padding-top: 170px;
+    color: white;
+    font-size: 50px;
+    font-weight: 100;
+}
+
+.bloc-1{
+    display: flex;
+    height: 280px;
+    width: 180px;
+    background-color: white;
+    border-radius: 35px;
+    margin: 100px auto 0px;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    align-items: center;
+}
+
+.bloc-2{
+    display: flex;
+    height: 280px;
+    width: 180px;
+    background-color: white;
+    border-radius: 35px;
+    margin: -200px 380px 0px auto;
+    opacity: 60%;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.bloc-3{
+    display: flex;
+    height: 280px;
+    width: 180px;
+    background-color: white;
+    border-radius: 35px;
+    margin: -200px 175px 0px auto;
+    opacity: 25%;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.bloc-5{
+    display: flex;
+    height: 280px;
+    width: 180px;
+    background-color: white;
+    border-radius: 35px;
+    margin: -360px auto 0px 380px;
+    opacity: 60%;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.bloc-4{
+    display: flex;
+    height: 280px;
+    width: 180px;
+    background-color: white;
+    border-radius: 35px;
+    margin: -280px auto 0px 175px;
+    opacity: 25%;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
